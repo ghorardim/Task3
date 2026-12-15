@@ -32,6 +32,6 @@ app.MapGet("/lcm", (string? x, string? y) =>
     );
 });
 
-var port = Environment.GetEnvironmentVariable("PORT") ?? "8080";
+var port = Environment.GetEnvironmentVariable("PORT") ?? "10000";
 
 app.Run($"http://0.0.0.0:{port}");
