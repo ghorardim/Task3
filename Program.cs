@@ -19,7 +19,7 @@ long LCM(int x, int y)
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
-app.MapGet("/lcm", (string? x, string? y) =>
+app.MapGet("/aamjabir_gmail_com", (string? x, string? y) =>
 {
     if (!int.TryParse(x, out int a) ||
         !int.TryParse(y, out int b) ||
